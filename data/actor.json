@@ -1,0 +1,24 @@
+{
+  "actor": "benthepythondev/edinburgh-open-data-scraper",
+  "actor_id": "A7AcdnPEEIyNuelDL",
+  "name": "edinburgh-open-data-scraper",
+  "title": "Edinburgh Open Data Scraper",
+  "description": "Collect Edinburgh Open Data records and export id, organization id, tags id, resources id, name, organization name as structured JSON, CSV or Excel data.",
+  "categories": [
+    "BUSINESS",
+    "AUTOMATION",
+    "OTHER"
+  ],
+  "store_url": "https://apify.com/benthepythondev/edinburgh-open-data-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/edinburgh-open-data-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/edinburgh-open-data-scraper",
+  "pricing_model": "FREE",
+  "pricing_effective_since": "2026-10-19T00:00:00.000Z",
+  "pricing_events": [],
+  "stats": {
+    "total_runs": 127,
+    "total_users": 2,
+    "total_users_30_days": 1
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~edinburgh-open-data-scraper"
+}

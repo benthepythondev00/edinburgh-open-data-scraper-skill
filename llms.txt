@@ -1,0 +1,34 @@
+# Edinburgh Open Data Scraper Agent Skill
+
+> Portable SKILL.md skill for querying the SmartDublin CKAN open-data catalogue (data.smartdublin.ie) through the Edinburgh Open Data Scraper Apify Actor, returning structured dataset rows with dataset ID, slug, title, organization, first tag, first resource URL and description, source and timestamp. The live build queries SmartDublin, not an Edinburgh endpoint, while the source field reads Edinburgh Open Data.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/edinburgh-open-data-scraper-skill --skill edinburgh-open-data-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/edinburgh-open-data-scraper-skill/main/skills/edinburgh-open-data-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/edinburgh-open-data-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/edinburgh-open-data-scraper
+
+## What it does
+
+- **Data source warning (checked 2026-12-24):** live build 1.0.1 calls `https://data.smartdublin.ie/api/3/action/package_search`; rows describe Dublin City Council and Irish regional datasets while every row carries `source: "Edinburgh Open Data"`. Check `organization_name` and `name` before treating rows as Edinburgh data.
+- Inputs: `query` (client-side filter over the fetched page; a miss fails the run; send `""`), `maxResults` (1 to 1000, default 3, sent as CKAN `rows`)
+- Returns one JSON row per dataset: `id`, `organization_id`, `tags_id`, `resources_id`, `name`, `organization_name`, `tags_name`, `resources_name`, `title`, `organization_title`, `url`, `resources_url`, `description`, `resources_description`, `source`, `scraped_at`
+- `description` is the organization description, not dataset notes; only the first tag and first resource are returned; licences are not returned
+- SmartDublin catalogue held 938 datasets on 2026-12-24; `rows=1000` returned all 938, so `--scan-all` covers the whole catalogue in one run
+- `query` never reaches CKAN; use `https://data.smartdublin.ie/api/3/action/package_search?q=<term>` for server-side search and `start` for paging
+- A request with zero matching rows fails the run and pushes no sentinel row
+- Bundled CLI: `skills/edinburgh-open-data-scraper/scripts/query_edinburgh_open_data.py` (standard library only, `--dry-run`, local filters `--query`, `--organization`, `--tag`, `--dataset-name`, `--scan-all`)
+- Pricing checked live 2026-12-24: FREE since 2026-10-19 (only Apify platform usage); the earlier `$0.0025` per result plus `$0.00005` start PAY_PER_EVENT price is superseded; the CLI sets a conservative `maxTotalChargeUsd` legacy ceiling at no cost today
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/edinburgh-open-data-scraper-skill/main/skills/edinburgh-open-data-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/edinburgh-open-data-scraper-skill/main/skills/edinburgh-open-data-scraper/references/output-fields.md
+- SmartDublin CKAN notes: https://raw.githubusercontent.com/benthepythondev00/edinburgh-open-data-scraper-skill/main/skills/edinburgh-open-data-scraper/references/smartdublin-ckan.md
+- Raw sample rows: https://raw.githubusercontent.com/benthepythondev00/edinburgh-open-data-scraper-skill/main/skills/edinburgh-open-data-scraper/examples/real-sample-output.json
+- Repository: https://github.com/benthepythondev00/edinburgh-open-data-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eb3c5fcb-5df4-4993-bf3a-c07afea32397",
+    "organization_id": "6f614fbd-3e03-4494-a3d8-e7cf27ee5662",
+    "tags_id": "36fd32df-a576-4171-8dee-cf6c8cc4cb15",
+    "resources_id": "ed21ae1e-2512-41bc-8160-7e4a204e4bd9",
+    "name": "dublin-public-cycle-parking-facilities",
+    "organization_name": "dublin-city-council",
+    "tags_name": "Bicycle stand",
+    "resources_name": "dublin-public-cycle-parking-facilities",
+    "title": "Dublin Public Cycle Parking Facilities",
+    "organization_title": "Dublin City Council",
+    "url": "https://www.dublincity.ie/sports-and-healthy-living/walking-and-cycling-dublin/find-secure-bike-parking-dublin",
+    "resources_url": "https://data.smartdublin.ie/geoserver/sd/dublin-bike-sheffield-cargo/wms?service=WMS&request=GetCapabilities&layers=sd%3Adublin-bike-sheffield-cargo",
+    "description": "The authority responsible for local government in the city of Dublin",
+    "resources_description": "The Dublin Public Cycle Parking Facilities dataset provides detailed information on public cycle parking infrastructure installed across Dublin City. This includes Sheffield bike stands, cargo bike stands and cycle lockers. The data represents the geographic locations of cycle parking facilities and the number of cycle stands or lockers available at each location. The dataset supports mapping, analysis and public transparency of cycle parking facilities managed or installed by Dublin City Council. It further enables users to understand the distribution and scale of cycle parking available throughout Dublin Administrative Area, and supports planners, researchers and the public in assessing sustainable transport infrastructure within the city. The main types of installed cycle parking infrastructure are: Sheffield Bike Stand: It is a simple inverted U-shaped bike rack designed for secure and efficient cycle parking. Cargo Bike Stand: Cargo bikes are cycles with purpose-built cargo carrying capacity. Electric-cargo bikes (often called e-cargo bikes) offer a greener, more sustainable mode of transporting goods than cars or vans. Cargo bike stands provide secure cycle parking for these cargo bikes. Cycle Locker: A cycle locker is a secure unit with a lockable door which is designed to contain a single bicycle. These lockers are fitted with smartlocks, meaning a user can open and close their locker - and pay for their bike's stay - all within a simple smartphone app. For more information regarding secure bike parking, please visit Find Secure Bike Parking | Dublin City Council.",
+    "source": "Edinburgh Open Data",
+    "scraped_at": "2026-12-24T02:06:15.597042+00:00"
+  },
+  {
+    "id": "4997223b-13b2-4c97-9e88-cd94c6d35aec",
+    "organization_id": "6f614fbd-3e03-4494-a3d8-e7cf27ee5662",
+    "tags_id": "b3884f84-3841-484b-8f07-cdb552770d1e",
+    "resources_id": "469a6fa0-abbb-4fb0-acce-567bed702bd5",
+    "name": "dublin-economic-monitor",
+    "organization_name": "dublin-city-council",
+    "tags_name": "Business",
+    "resources_name": "Data ESRI KBC Dublin current conditions",
+    "title": "Dublin Economic Monitor DCC",
+    "organization_title": "Dublin City Council",
+    "url": "https://www.dublineconomy.ie/",
+    "resources_url": "https://data.smartdublin.ie/dataset/4997223b-13b2-4c97-9e88-cd94c6d35aec/resource/469a6fa0-abbb-4fb0-acce-567bed702bd5/download/esri-kbc-dublin-current-conditions.csv",
+    "description": "The authority responsible for local government in the city of Dublin",
+    "resources_description": "Consumer sentiment in Dublin",
+    "source": "Edinburgh Open Data",
+    "scraped_at": "2026-12-24T02:06:15.597109+00:00"
+  }
+]
